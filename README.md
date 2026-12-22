@@ -63,6 +63,7 @@ Political Science is the study of politics, government systems, political behavi
 - [World Bank Governance Indicators](https://info.worldbank.org/governance/wgi/) – Metrics for voice, accountability, corruption, and more.
 - [The Manifesto Project](https://manifesto-project.wzb.eu/) – Political party platforms and ideological positions.
 - [Correlates of War](https://correlatesofwar.org/) – Historical data on wars and international conflicts.
+- [India Election Results Open Data (ChunavUpdate)](https://chunavupdate.com/en/open-data/) – CC BY 4.0 JSON datasets of Indian Lok Sabha, Vidhan Sabha, panchayat, and urban local-body election results compiled from official ECI and SEC records.
 
 ## Research Tools
 
